@@ -22,3 +22,8 @@ Our [third-year team project](https://github.com/prabashmalhara/e21-3yp-Mountain
 [Summit Gear](https://github.com/prabashmalhara/summit-gear-portal) covers the software side of managing field devices. Users register hardware by serial number and access downloads for approved devices. The portal uses Next.js, TypeScript and Supabase.
 
 I'm also learning PyTorch and exploring how to run machine learning models on resource-constrained devices.
+
+
+[LinkedIn](https://www.linkedin.com/in/prabash-rathnayaka-4072a330a/) |
+[Portfolio](https://prabashmalhara.github.io/) |
+[Email](mailto:prabashrv2001@gmail.com)
